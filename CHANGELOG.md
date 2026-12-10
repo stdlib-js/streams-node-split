@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-07)
+## Unreleased (2026-12-10)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`570982b`](https://github.com/stdlib-js/stdlib/commit/570982b48ef649157c6c1a0997a951fa862021ec) - **docs:** add missing `@throws` tags [(#12748)](https://github.com/stdlib-js/stdlib/pull/12748) _(by Philipp Burckhardt)_
 -   [`0dc62ae`](https://github.com/stdlib-js/stdlib/commit/0dc62ae39a4817ff888e9736c3ea599f6beff4e5) - **build:** replace `eslint-plugin-node` with `eslint-plugin-n` [(#10952)](https://github.com/stdlib-js/stdlib/pull/10952) _(by Philipp Burckhardt, Athan Reines)_
 -   [`1e7e03b`](https://github.com/stdlib-js/stdlib/commit/1e7e03b9a3b56da409994059f6dbf54d318bcc28) - **bench:** refactor to use string interpolation in `streams` [(#11589)](https://github.com/stdlib-js/stdlib/pull/11589) _(by Karan Anand)_
 
